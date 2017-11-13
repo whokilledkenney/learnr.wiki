@@ -23,7 +23,8 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 
 ***
 
-# Basic Types of R Objects
+# R Type System
+**_Fundamental/Basic Types of R Objects_:**
 ## Vectors
 * The simplest R object type; most basic unit of data in R 
 * A single integer (i.e. `[1]`) is represented as a vector with a length of 1
@@ -43,3 +44,4 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
      `a`  
      `## [1] 1 2 3 4`
       
+* 
