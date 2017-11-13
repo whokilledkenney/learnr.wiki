@@ -33,7 +33,7 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
  * **Lists** (Generic vectors) = linear vectors (1D) and elements can be of different object classes
 
 * Vectors have three common properties: 
- * Class `typeof()` – _what it is_
+ * Class/Type `typeof()` – _what it is_
  * Length `length()` – _how many elements it contains_
  * Attributes `attributes()` – _ additional arbitrary metadata_
 
@@ -44,4 +44,7 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
      `a`  
      `## [1] 1 2 3 4`
       
-* 
+* Since all elements within an atomic vector must be of the same class, **coercion** happens when you try to put objects of different classes into the same vector
+
+     `str(c("a", 1))`  
+     `## chr [1:2] "a" "1" # This output shows that combining an integer and a character produces a character`
