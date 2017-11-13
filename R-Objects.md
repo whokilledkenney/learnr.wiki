@@ -51,8 +51,14 @@ _There are two ways to create vectors: specific elements w/ `c()` and sequence o
      `str(c("a", 1))`  
      `## chr [1:2] "a" "1" # This output shows that combining an integer and a character produces a character`
 
-* You can also create vectors made up of a sequence of numbers, using a colon `:` 
+* Coercion primarily happens automatically, but you can also manually coerce vectors explicitly with `as.`
 
-      `seqvector <- 2:14`
+       as.numeric(x)
+      as.character(x)
+      as.logical(x)
 
-* 
+
+* You can also create vectors made up of a sequence of numbers, using a colon `:`; below `x` is an atomic vector
+
+     sequence.vector <- 2:14
+
