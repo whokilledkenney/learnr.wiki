@@ -14,7 +14,7 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 4. character (categorical; words and letters)
 5. complex (i.e. 4i)
 ### Functions to Understand R Objects:
-      `typeof() # What is it? 
+      typeof() # What is it? 
 
 ***
 
