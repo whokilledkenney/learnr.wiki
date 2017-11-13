@@ -67,7 +67,7 @@ _**Matrices and arrays are special kinds of atomic vectors**_
 * Distinguishing feature is that they have the `dim()` attribute, meaning "dimensions" (number of rows & columns)
  * A matrix has two dimensions: columns and rows 
 
-      # Create some vectors with your data   
+      \# Create some vectors with your data   
       a <- c(2, 4, 6)  
       b <- c(8, 4, 1)  
       c <- c(3, 3, 6)  
