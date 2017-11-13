@@ -8,11 +8,12 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 * Data frame (2D)
 
 ## The 5 Basic Atomic R Classes:
-1. logical (i.e. `TRUE`/`FALSE`)
+1. logical (i.e. `TRUE`/`FALSE` & `NA`)
 2. integer (number; no decimals)
 3. numeric/double (number + decimals)
 4. character/string (categorical; words and letters)
 5. complex (i.e. 4i)
+
 ### Functions to Understand Characteristics of R Objects:
       typeof() / class() # What is it? 
       storage.mode() / mode() # How is it stored?
@@ -28,18 +29,13 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 * A single integer (i.e. `[1]`) is represented as a vector with a length of 1
 * Vectors can be **atomic** or **generic** (use `is.atomic()` and `is.list()` to see what kind of vector an object is)
  * **Atomic vectors** = linear vectors (1D) with elements of a single object class
-  * Created using `c()`, which means "combine"
-
-       a <- c(1, 2, 3, 4)  
-       a   
-       \## [1] 1 2 3 4
-
-
  * **Lists** (Generic vectors) = linear vectors (1D) and elements can be of different object classes
 
 * Vectors have three common properties: 
  * Class `typeof()` – _what it is_
  * Length `length()` – _how many elements it contains_
  * Attributes `attributes()` – _ additional arbitrary metadata_
+
 ### Atomic Vectors
-* Created using `c()`, which means "combine" 
+* Created using `c()`, which means "combine"
+     `a <- c(1, 2, 3, 4)`
