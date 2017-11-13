@@ -14,10 +14,11 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 4. character/string (categorical; words and letters)
 5. complex (i.e. 4i)
 
-### Functions to Understand Characteristics of R Objects:
+### Functions to Examine Atomic Objects (Vectors):
       typeof() / class() # What is it? 
       storage.mode() / mode() # How is it stored?
       length() # How long is it?
+      str() # Overall structure
       dim() # How many rows & columns? (for generic objects) 
 
 
@@ -38,6 +39,7 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
  * Attributes `attributes()` – _ additional arbitrary metadata_
 
 ### Atomic Vectors
+_There are two ways to create vectors: specific elements w/ `c()` and sequence of numbers w/ `:`_
 * Created using `c()`, which means "combine"
 
      `a <- c(1, 2, 3, 4) # Assign a name to the vector`  
@@ -48,3 +50,9 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 
      `str(c("a", 1))`  
      `## chr [1:2] "a" "1" # This output shows that combining an integer and a character produces a character`
+
+* You can also create vectors made up of a sequence of numbers, using a colon `:` 
+
+      `seqvector <- 2:14`
+
+* 
