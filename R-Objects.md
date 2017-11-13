@@ -29,9 +29,11 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 * Vectors can be **atomic** or **generic** (use `is.atomic()` and `is.list()` to see what kind of vector an object is)
  * **Atomic vectors** = linear vectors (1D) with elements of a single object class
   * Created using `c()`, which means "combine"
-       a <- c(1, 2, 3, 4)
-       a
-       \## [1] 1 2 3 4 
+
+      a <- c(1, 2, 3, 4)
+      a
+      \## [1] 1 2 3 4 
+
  * **Lists** (Generic vectors) = linear vectors (1D) and elements can be of different object classes
 * Use
 
