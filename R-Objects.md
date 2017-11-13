@@ -31,7 +31,7 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
   * Created using `c()`, which means "combine"
        a <- c(1, 2, 3, 4)
        a
-       ## [1] 1 2 3 4
+       \## [1] 1 2 3 4 
  * **Lists** (Generic vectors) = linear vectors (1D) and elements can be of different object classes
 * Use
 
