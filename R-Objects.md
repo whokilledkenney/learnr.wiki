@@ -39,6 +39,7 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 ### Atomic Vectors
 * Created using `c()`, which means "combine"
 
-     `a <- c(1, 2, 3, 4)  # Assign a name to the vector`
-     `a`
+     `a <- c(1, 2, 3, 4) # Assign a name to the vector`  
+     `a  
+     `## [1] 1 2 3 4 
       
