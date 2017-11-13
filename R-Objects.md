@@ -13,8 +13,12 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 3. numeric (number + decimals)
 4. character (categorical; words and letters)
 5. complex (i.e. 4i)
-### Functions to Understand R Objects:
+### Functions to Understand Atomic R Objects:
       typeof() # What is it? 
+      class() # What is it?
+      storage.mode() # What is it?
+      length() # How long is it?
+  
 
 ***
 
