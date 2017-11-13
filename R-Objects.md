@@ -30,8 +30,8 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 * The simplest R object type; most basic unit of data in R 
 * A single integer (i.e. `[1]`) is represented as a vector with a length of 1
 * Vectors can be **atomic** or **generic** (use `is.atomic()` and `is.list()` to see what kind of vector an object is)
- * **Atomic vectors** = linear vectors (1D) with elements of a single object class
- * **Lists** (Generic vectors) = linear vectors (1D) and elements can be of different object classes
+ * **Atomic vectors** = linear vectors with elements of a single object class
+ * **Lists** (Generic vectors) = linear vectors and elements can be of different object classes
 
 * Vectors have three common properties: 
  * Class/Type `typeof()` – _what it is_
@@ -58,7 +58,18 @@ _There are two ways to create vectors: specific elements w/ `c()` and sequence o
       as.logical(x)
 
 
-* You can also create vectors made up of a sequence of numbers, using a colon `:`; below `x` is an atomic vector
+* You can also create vectors made up of a sequence of numbers, using a colon `:`
 
      `sequence.vector <- 2:14`
 
+_**Matrices and arrays are special kinds of atomic vectors**_
+### Matrices 
+* Distinguishing feature is that they have the `dim()` attribute, meaning "dimensions" (number of rows & columns)
+ * A matrix has two dimensions: columns and rows 
+
+      # Create some vectors with your data   
+      a <- c(2, 4, 6)  
+      b <- c(8, 4, 1)  
+      c <- c(3, 3, 6)  
+      #
+      
