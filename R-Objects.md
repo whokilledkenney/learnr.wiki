@@ -7,12 +7,20 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 * List (1D)
 * Data frame (2D)
 
+## The 5 Basic Atomic R Classes:
+1. logical (i.e. `TRUE`/`FALSE`)
+2. integer (number; no decimals)
+3. numeric (number + decimals)
+4. character (categorical; words and letters)
+5. complex (i.e. 4i)
+### Functions to Understand R Objects:
+      `typeof() # What is it? 
+
 ***
 
 # Basic Types of R Objects
-### Vectors
+## Vectors
 * The simplest R object type; most basic unit of data in R 
-* An ordered set of elements of the **same type**
 * A single integer (i.e. `[1]`) is represented as a vector with a length of 1
 * Vectors can be **atomic** or **generic**...
- * Atomic vectors = 
+ * **Atomic vectors** = 
