@@ -26,8 +26,12 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 ## Vectors
 * The simplest R object type; most basic unit of data in R 
 * A single integer (i.e. `[1]`) is represented as a vector with a length of 1
-* Vectors can be **atomic** or **generic** (use `is.atomic` and `is.list` to see what kind of vector an object is)
+* Vectors can be **atomic** or **generic** (use `is.atomic()` and `is.list()` to see what kind of vector an object is)
  * **Atomic vectors** = linear vectors (1D) with elements of a single object class
+  * Created using `c()`, which means "combine"
+       a <- c(1, 2, 3, 4)
+       a
+       ## [1] 1 2 3 4
  * **Lists** (Generic vectors) = linear vectors (1D) and elements can be of different object classes
 * Use
 
