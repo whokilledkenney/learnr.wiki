@@ -53,8 +53,8 @@ _There are two ways to create vectors: specific elements w/ `c()` and sequence o
 ```
 > str(c("a", 1)) 
 
-## This output shows that combining an integer and a character produces a character
-> chr [1:2] "a" "1" 
+# This output shows that combining an integer and a character produces a character
+## chr [1:2] "a" "1" 
 ```
 
 * Coercion primarily happens automatically, but you can also manually coerce vectors explicitly with `as.`
