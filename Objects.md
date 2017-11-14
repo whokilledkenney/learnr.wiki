@@ -21,3 +21,12 @@
 ### Atomic Vectors
 * Most basic data structure (objects' storage method)
 * A one-dimensional set of elements of the same `typeof()` and `length()`
+
+```
+# "a" is an atomic vector w/ a length of 1:
+> a <- 107
+> length(a)
+
+## [1] 1
+```
+
