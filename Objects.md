@@ -5,6 +5,8 @@
 4. Character/Strings (categorical; words and letters)
 5. Complex (i.e. 4i)
 
+***
+
 ```
 # The as. command forces an object to belong to a certain class
 > as.numeric
@@ -49,5 +51,4 @@ COMMAND: `as.(object, class, strict=TRUE)`
 > ages
 ```
 
-```
 
