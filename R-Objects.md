@@ -84,7 +84,25 @@ sequence.vector <- 2:14
 
 ### Lists (Generic Vectors)
 * The objects in a list don't have to be the same length or class
+* Sometimes called "recursive vectors" because they can contain other lists, which makes them different from atomic vectors 
 
+```
+# Find out if `x` is a list
+> is.list(x)
+```
+
+* Instead of `c()`, lists use `list()`
+```
+> x <- list(1:3, "a", c(TRUE, FALSE), c(2.3, 5.9))
+> str(x) 
+```
+```
+## List of 4
+## $ : int [1:3] 1 2 3
+## $ : chr "a"
+## $ : logi [1:3] TRUE, FALSE
+## $ : num [1:2] 2.3 5.9
+```
 
 ***
 
@@ -112,6 +130,7 @@ _**Matrices and arrays are special kinds of atomic vectors**_
 ```
 
 * `byrow`: logical. If `FALSE` (the default), the matrix is filled w/ columns. If `TRUE`, the matrix is filled w/ rows. 
+* `x...`: 
 
 
 ```
@@ -119,3 +138,4 @@ _**Matrices and arrays are special kinds of atomic vectors**_
 > is.matrix(x)
 ```
 * If `is.matrix` returns `TRUE`, then `x` is a matrix. That means it has a `dim` attribute of `length` and `FALSE` otherwise. 
+* Dimensions turn vectors into matrices
