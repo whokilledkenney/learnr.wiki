@@ -71,6 +71,7 @@
 sequence.vector <- 2:14
 ```
 
+
 ```
 # HOW TO NAME A VECTOR:
 # Create a newly named vector:
