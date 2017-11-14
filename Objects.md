@@ -21,6 +21,29 @@
 
 `strict=`: if `TRUE`, then the returned object must be strictly from the target class.
 
+### Attributes
+* All objects can have arbitrary additional attributes, used to store metadata about the object.
+* Attributes can be thought of as a named list (with unique names)
+* There are three important object attributes to note: 
+ * _Names_ – a character vector (string) giving each element a name
+ * _Dimensions_ – used to turn vectors into matrices and arrays
+ * _Class_
+
+```
+> names()
+> dim()
+> class()
+```
+
+```
+# HOW TO NAME A VECTOR:
+# Create a newly named vector:
+> x <- c(a=1, b=2, c=3)
+# Or, rename an existing vector:
+> x <- 1:3
+> names(x) <- c("a", "b", "c")
+``` 
+
 ***
 # Data Structures
 * [Atomic Vectors](https://github.com/whokilledkenney/learnr/wiki/Objects#atomic-vectors)
