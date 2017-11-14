@@ -110,7 +110,7 @@ sequence.vector <- 2:14
 > is.recursive(x)
 ```
 
-### Factors
+## Factors
 * A vector that can only contain predefined values.
 * Is used to store and represent categorical data.
 * Factors are built on top of integer vectors using two attributes: the `class` is makes factors behave differently than regular integer vectors, and the `levels` define the set of allowed values.
