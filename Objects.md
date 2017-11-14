@@ -129,3 +129,6 @@ sequence.vector <- 2:14
 ```
 > x <- factor(c("yes", "no", "no"), levels = c("yes", "no"))
 ```
+
+## Matrices
+* A matrix is a two-dimensional atomic vector, which means it has columns and rows. Essentially, matrices are atomic vectors with dimensions, `dim()`, added to it.
