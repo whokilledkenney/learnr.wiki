@@ -1,12 +1,11 @@
-## Basic Data Types
+# Basic Data Types
 1. Logical (`TRUE`/`FALSE`)
 2. Integer (numbers but no decimals)
 3. Numeric/Double (numbers + decimals)
 4. Character/Strings (categorical; words and letters)
 5. Complex (i.e. 4i)
 
-***
-
+### Coercion 
 ```
 # The as. command forces an object to belong to a certain class
 > as.numeric
