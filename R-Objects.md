@@ -42,7 +42,7 @@ dim() # How many rows & columns? (for generic vectors)
 **Vectors have three common properties:** 
  * Class/Type `typeof()` – _what it is_
  * Length `length()` – _how many elements it contains_
- * Attributes `dim()` – _ additional arbitrary metadata_
+ * Attributes `dim()` – _additional arbitrary metadata_
 
 ***
 
