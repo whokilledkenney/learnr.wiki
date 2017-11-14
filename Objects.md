@@ -4,7 +4,6 @@
 [Basic Data Types]
 
 
-_DATA STRUCTURES_
 
 
 [Vectors]
@@ -20,3 +19,12 @@ _DATA STRUCTURES_
 
 ***
 # Data Structures
+* Atomic Vectors
+* Lists
+* Matrices & Arrays
+* Data frames
+* Factors
+
+### Atomic Vectors
+* Most basic data structure (objects' storage method)
+* A one-dimensional set of elements of the same `typeof()` and `length()`
