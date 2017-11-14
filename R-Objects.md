@@ -51,9 +51,9 @@ _There are two ways to create vectors: specific elements w/ `c()` and sequence o
 * Since all elements within an atomic vector must be of the same class, **coercion** happens when you try to put objects of different classes into the same vector
 
 ```
-str(c("a", 1)) 
+> str(c("a", 1)) 
 
-## chr [1:2] "a" "1" # This output shows that combining an integer and a character produces a character
+> ## chr [1:2] "a" "1" # This output shows that combining an integer and a character produces a character
 ```
 
 * Coercion primarily happens automatically, but you can also manually coerce vectors explicitly with `as.`
