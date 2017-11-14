@@ -1,4 +1,7 @@
 # Table of Contents
+### Getting Started
+[R Markdown]
+
 ### Understanding R
 [R Language](https://github.com/whokilledkenney/learnr/wiki/R-Language)
 
