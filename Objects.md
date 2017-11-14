@@ -114,7 +114,7 @@ sequence.vector <- 2:14
 * A vector that can only contain predefined values.
 * Is used to store and represent categorical data.
 * Factors are built on top of integer vectors using two attributes: the `class` is makes factors behave differently than regular integer vectors, and the `levels` define the set of allowed values.
-* They look like character vectors, but they're actually just integers that have categorical labels on them.
+* They look like character vectors, but they're actually just integers that have categorical labels on them. However for simplicity, factors can be thought of as categorical variables.
 * Factors can be created using `factor()`, with the input being a character vector.
 
 ```
