@@ -1,16 +1,3 @@
-**PAGE CONTENTS**
-
-
-[Basic Data Types]
-
-
-
-
-[Vectors]
-* [Atomic Vectors]
-* [Generic Vectors/Lists]
-
-***
 ## Basic Data Types
 1. Logical (`TRUE`/`FALSE`)
 2. Integer (numbers but no decimals)
@@ -19,7 +6,7 @@
 
 ***
 # Data Structures
-* Atomic Vectors
+* [Atomic Vectors](https://github.com/whokilledkenney/learnr/wiki/Objects#atomic-vectors)
 * Lists
 * Matrices & Arrays
 * Data frames
