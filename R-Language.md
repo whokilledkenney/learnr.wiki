@@ -22,3 +22,5 @@
 
 ### Operations
 * R operates on named _data structures_. The simplest kind of such structures are numeric _atomic vectors_, which consist of a set of elements of the same type and length. 
+* R _functions_ are invoked by calling up their name. They are followed by parentheses, which contain arguments. 
+
