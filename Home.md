@@ -1,3 +1,8 @@
 # Table of Contents
 
 [R Language](https://github.com/whokilledkenney/learnr/wiki/R-Language)
+
+
+***
+# Links
+* (Data APIs/feeds available as R packages–Stats Exchange)[https://stats.stackexchange.com/questions/12670/data-apis-feeds-available-as-packages-in-r]
