@@ -34,7 +34,7 @@
 * _HOMOGENEOUS_: atomic vectors (1D), matrices (2D) and arrays (nD)
 * _HETEROGENEOUS_: lists (1D) and data frames (2D)
 
-### Atomic Vectors
+## Atomic Vectors
 * Most basic data structure (objects' storage method)
 * A one-dimensional set of elements of the same `typeof()` and `length()`
 
@@ -57,3 +57,19 @@
 * Double (numeric)
 * Strings (character)
 * Complex
+
+## Lists
+* aka "Generic Vectors"
+* Set of elements that can be of different type and length
+* Instead of using `c()`, as with atomic vectors, use `list()`
+
+```
+> x <- list(1:3, "a", c(TRUE, FALSE), c(2.3, 5.9))
+> str(x)
+
+## List of 4
+## $ : int [1:3] 1 2 3
+## $ : chr "a"
+## $ : logi [1:3] TRUE, FALSE
+## $ : num [1:2] 2.3 5.9
+``` 
