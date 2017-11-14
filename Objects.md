@@ -78,3 +78,9 @@ sequence.vector <- 2:14
 ## $ : logi [1:3] TRUE, FALSE
 ## $ : num [1:2] 2.3 5.9
 ``` 
+
+* Lists are also known as _recursive vectors_
+```
+# Find out if an object is a list or not
+> is.recursive(x)
+```
