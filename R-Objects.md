@@ -70,7 +70,9 @@ _There are two ways to create vectors: specific elements w/ `c()` and sequence o
 
 * You can also create vectors made up of a sequence of numbers, using a colon `:`
 
-     `sequence.vector <- 2:14`
+```
+sequence.vector <- 2:14
+```
 
 ***
 
