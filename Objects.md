@@ -1,4 +1,6 @@
 **PAGE CONTENTS**
+
+
 [Basic Data Types]
 _DATA STRUCTURES_
 [Vectors]
