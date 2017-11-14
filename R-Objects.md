@@ -14,7 +14,7 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 4. character/string (categorical; words and letters)
 5. complex (i.e. 4i)
 
-### Functions to Examine Atomic Objects (Vectors):
+### Functions to Examine Vectors:
 
 ```
 typeof() / class() # What is it? 
@@ -25,7 +25,7 @@ length() # How long is it?
      
 str() # Overall structure
       
-dim() # How many rows & columns? (for generic vectors) 
+dim() # How many rows & columns? (for matrices and data frames) 
 ```
 
 ***
