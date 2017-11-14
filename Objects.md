@@ -50,4 +50,8 @@
 > ages
 ```
 
-
+**TYPES OF ATOMIC VECTORS:**
+* Logical
+* Double (numeric)
+* Strings (character)
+* Complex
