@@ -19,8 +19,15 @@
 # To remove an object:
 > rm()
 ```
+* Objects are either **Atomic Vectors** (all elements are the same type and same length) or **Generic Vectors/Lists** (elements can be different types and lengths)
 
-### Operations
-* R operates on named _data structures_. The simplest kind of such structures are numeric _atomic vectors_, which consist of a set of elements of the same type and length. 
-* R _functions_ are invoked by calling up their name. They are followed by parentheses, which contain arguments. 
-
+**_All R objects have a specific class, type, and dimension._**
+* _Class_ = what the object looks like; classes are attached to an object as attributes (what is it?)
+* _Type_ = the object's specific data structure (what is it?)
+* _Attributes_ = primarily arbitrary metadata (does the object have any metadata?)
+* _Dimensions_ = rows and columns
+```
+> class()
+> typeof()
+> dim()
+```
