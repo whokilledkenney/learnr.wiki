@@ -44,9 +44,12 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 _There are two ways to create vectors: specific elements w/ `c()` and sequence of numbers w/ `:`_
 * Created using `c()`, which means "combine"
 
-     `a <- c(1, 2, 3, 4) # Assign a name to the vector`  
-     `a`  
-     `## [1] 1 2 3 4`
+```
+> a <- c(1, 2, 3, 4) # Assign a name to the vector  
+> a  
+
+## [1] 1 2 3 4
+```
       
 * Since all elements within an atomic vector must be of the same class, **coercion** happens when you try to put objects of different classes into the same vector
 
