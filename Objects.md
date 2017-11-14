@@ -33,15 +33,6 @@
 > names()
 > dim()
 > class()
-```
-
-```
-# HOW TO NAME A VECTOR:
-# Create a newly named vector:
-> x <- c(a=1, b=2, c=3)
-# Or, rename an existing vector:
-> x <- 1:3
-> names(x) <- c("a", "b", "c")
 ``` 
 
 ***
@@ -78,6 +69,15 @@
 * But vectors can also contain a series/sequence of elements, by using `:` instead of `c()`
 ```
 sequence.vector <- 2:14
+```
+
+```
+# HOW TO NAME A VECTOR:
+# Create a newly named vector:
+> x <- c(a=1, b=2, c=3)
+# Or, rename an existing vector:
+> x <- 1:3
+> names(x) <- c("a", "b", "c")
 ```
 
 **TYPES OF ATOMIC VECTORS:**
