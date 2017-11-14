@@ -24,7 +24,7 @@
 ***
 # Data Structures
 * [Atomic Vectors](https://github.com/whokilledkenney/learnr/wiki/Objects#atomic-vectors)
-* Lists
+* [Lists](https://github.com/whokilledkenney/learnr/wiki/Objects#lists)
 * Matrices & Arrays
 * Data frames
 * Factors
