@@ -45,7 +45,8 @@ _There are two ways to create vectors: specific elements w/ `c()` and sequence o
 * Created using `c()`, which means "combine"
 
 ```
-> a <- c(1, 2, 3, 4) # Assign a name to the vector  
+# Assign a name to the vector 
+> a <- c(1, 2, 3, 4)  
 > a  
 
 ## [1] 1 2 3 4
