@@ -13,7 +13,7 @@
 > as.character
 > as.factor
 ```
-COMMAND: `as.(object, class, strict=TRUE)`
+* COMMAND: `as.(object, class, strict=TRUE)`
 
 `object`: any R object.
 
