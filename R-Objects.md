@@ -93,8 +93,8 @@ _**Matrices and arrays are special kinds of atomic vectors**_
 * Distinguishing feature is that they have the `dim()` attribute, meaning "dimensions" (number of rows & columns)
  * A matrix has two dimensions: columns and rows 
 
+
 * `matrix(x..., ncol = , nrow = , byrow = TRUE / FALSE)`
- * 
 ```# Create some vectors with your data   
 > a <- c(2, 4, 6)  
 > b <- c(8, 4, 1)  
@@ -113,9 +113,9 @@ _**Matrices and arrays are special kinds of atomic vectors**_
 
 * `byrow`: logical. If `FALSE` (the default), the matrix is filled w/ columns. If `TRUE`, the matrix is filled w/ rows. 
 
+
 ```
 # Find out if the object is a matrix
 > is.matrix(x)
 ```
-
 * If `is.matrix` returns `TRUE`, then `x` is a matrix. That means it has a `dim` attribute of `length` and `FALSE` otherwise. 
