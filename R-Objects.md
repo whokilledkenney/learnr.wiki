@@ -33,7 +33,7 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
  * **Atomic vectors** = linear vectors with elements of a single object class
  * **Lists** (Generic vectors) = linear vectors and elements can be of different object classes
 
-* Vectors have three common properties: 
+**Vectors have three common properties:** 
  * Class/Type `typeof()` – _what it is_
  * Length `length()` – _how many elements it contains_
  * Attributes `attributes()` – _ additional arbitrary metadata_
