@@ -15,12 +15,18 @@ _R objects can be organized by their **dimensionality** (1D, 2D, nD) or whether 
 5. complex (i.e. 4i)
 
 ### Functions to Examine Atomic Objects (Vectors):
-      typeof() / class() # What is it? 
-      storage.mode() / mode() # How is it stored?
-      length() # How long is it?
-      str() # Overall structure
-      dim() # How many rows & columns? (for generic objects) 
 
+```
+typeof() / class() # What is it? 
+      
+storage.mode() / mode() # How is it stored?
+      
+length() # How long is it?
+     
+str() # Overall structure
+      
+dim() # How many rows & columns? (for generic vectors) 
+```
 
 ***
 
