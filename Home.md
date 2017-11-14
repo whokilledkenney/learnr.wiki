@@ -5,4 +5,4 @@
 
 ***
 # Links
-* (Data APIs/feeds available as R packages–Stats Exchange)[https://stats.stackexchange.com/questions/12670/data-apis-feeds-available-as-packages-in-r]
+* [Data APIs/feeds available as R packages–Stats Exchange](https://stats.stackexchange.com/questions/12670/data-apis-feeds-available-as-packages-in-r)
