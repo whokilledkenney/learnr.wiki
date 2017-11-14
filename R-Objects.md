@@ -71,18 +71,15 @@ _**Matrices and arrays are special kinds of atomic vectors**_
 > a <- c(2, 4, 6)  
 > b <- c(8, 4, 1)  
 > c <- c(3, 3, 6) 
-```
  
-```# Make a matrix 
+# Make a matrix 
 > m <- matrix(c(a, b, c), nrow = 3, byrow = TRUE)
 > rownames(m) <- c("a", "b", "c")
 > colnames(m) <- c("q1", "q2", "q3")
-```
 
-```> m
-```
+> m
 
-```# Check the attributes
+# Check the attributes
 > dim(m)
 ```
       
