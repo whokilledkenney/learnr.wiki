@@ -3,6 +3,7 @@
 2. Integer (numbers but no decimals)
 3. Numeric/Double (numbers + decimals)
 4. Character/Strings (categorical; words and letters)
+5. Complex (i.e. 4i)
 
 ***
 # Data Structures
@@ -11,6 +12,11 @@
 * Matrices & Arrays
 * Data frames
 * Factors
+
+**_The Two Ways to Define an R Object_: Dimensions & Hetero/Homogeneity**
+
+* _HOMOGENEOUS_: atomic vectors (1D), matrices (2D) and arrays (nD)
+* _HETEROGENEOUS_: lists (1D) and data frames (2D)
 
 ### Atomic Vectors
 * Most basic data structure (objects' storage method)
