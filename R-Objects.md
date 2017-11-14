@@ -68,10 +68,21 @@ _**Matrices and arrays are special kinds of atomic vectors**_
  * A matrix has two dimensions: columns and rows 
 
 ```# Create some vectors with your data   
-a <- c(2, 4, 6)  
-b <- c(8, 4, 1)  
-c <- c(3, 3, 6) 
+> a <- c(2, 4, 6)  
+> b <- c(8, 4, 1)  
+> c <- c(3, 3, 6) 
+```
  
-# Make a matrix in which the rows are dogs and the columns are barks
-m <- matrix(c(
+```# Make a matrix 
+> m <- matrix(c(a, b, c), nrow = 3, byrow = TRUE)
+> rownames(m) <- c("a", "b", "c")
+> colnames(m) <- c("q1", "q2", "q3")
+```
+
+```> m
+```
+
+```# Check the attributes
+> dim(m)
+```
       
