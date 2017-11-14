@@ -103,7 +103,7 @@ sequence.vector <- 2:14
 ## $ : logi [1:3] TRUE, FALSE
 ## $ : num [1:2] 2.3 5.9
 ```
-
+* The `typeof()` of a list is `list`
 ***
 
 _**Matrices and arrays are special kinds of atomic vectors**_
