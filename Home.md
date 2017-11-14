@@ -1,4 +1,8 @@
 # Table of Contents
-1. [Conceptualizing R Language](https://github.com/whokilledkenney/learnr/wiki/Conceptualizing-R-Language)
-2. [R Objects](https://github.com/whokilledkenney/learnr/wiki/R-Objects)
- * [Basic Types/Classes of R Objects](https://github.com/whokilledkenney/learnr/wiki/R-Objects#the-5-basic-atomic-r-classes)
+
+## Conceptual 
+1. [R Language](https://github.com/whokilledkenney/learnr/wiki/Conceptualizing-R-Language)
+
+## Working with R
+1. [R Objects](https://github.com/whokilledkenney/learnr/wiki/R-Objects)
+2. [Basic Types/Classes of R Objects](https://github.com/whokilledkenney/learnr/wiki/R-Objects#the-5-basic-atomic-r-classes)
