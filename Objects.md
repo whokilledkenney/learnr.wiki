@@ -52,6 +52,11 @@
 ## [1] 47 28 77
 ```
 
+* But vectors can also contain a series/sequence of elements, by using `:` instead of `c()`
+```
+sequence.vector <- 2:14
+```
+
 **TYPES OF ATOMIC VECTORS:**
 * Logical
 * Double (numeric)
