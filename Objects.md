@@ -131,4 +131,9 @@ sequence.vector <- 2:14
 ```
 
 ## Matrices
-* A matrix is a two-dimensional atomic vector, which means it has columns and rows. Essentially, matrices are atomic vectors with dimensions, `dim()`, added to it.
+* A matrix is a two-dimensional atomic vector, which means it has columns and rows. 
+* Essentially, matrices are atomic vectors with dimensions, `dim()`, added to it.
+* Matrices are constructed column-wise.
+* COMMAND: `matrix(x, nrow=, ncol=, byrow=TRUE/FALSE)`
+`x`: any R object
+`nrow/ncol`: the number of rows and columns, respectively
