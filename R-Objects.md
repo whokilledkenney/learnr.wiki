@@ -94,7 +94,7 @@ _**Matrices and arrays are special kinds of atomic vectors**_
  * A matrix has two dimensions: columns and rows 
 
 
-* `matrix(x..., ncol = , nrow = , byrow = TRUE / FALSE)`
+* Command: `matrix(x..., ncol = , nrow = , byrow = TRUE / FALSE)`
 ```# Create some vectors with your data   
 > a <- c(2, 4, 6)  
 > b <- c(8, 4, 1)  
