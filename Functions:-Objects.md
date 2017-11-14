@@ -1,4 +1,6 @@
 ## Vector Functions
+
+**DEAL W/ VECTORS**
 ```
 > sort(x) # Return x sorted
 
@@ -6,3 +8,11 @@
 
 > unique(x) # See unique values
 ```
+
+**CREATE A VECTOR**
+```
+> c()
+
+# OR
+
+> :
