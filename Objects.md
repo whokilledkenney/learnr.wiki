@@ -34,7 +34,8 @@
 > dim()
 > class()
 ``` 
-
+### Functions
+* Functions are objects; they're stored within R
 ***
 # Data Structures
 * [Atomic Vectors](https://github.com/whokilledkenney/learnr/wiki/Objects#atomic-vectors)
