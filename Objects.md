@@ -5,6 +5,21 @@
 4. Character/Strings (categorical; words and letters)
 5. Complex (i.e. 4i)
 
+```
+# The as. command forces an object to belong to a certain class
+> as.numeric
+> as.integer
+> as.character
+> as.factor
+```
+COMMAND: `as.(object, class, strict=TRUE)`
+
+`object`: any R object.
+
+`class`: the target class in which the object should be coerced.
+
+`strict=`: if `TRUE`, then the returned object must be strictly from the target class.
+
 ***
 # Data Structures
 * [Atomic Vectors](https://github.com/whokilledkenney/learnr/wiki/Objects#atomic-vectors)
@@ -26,7 +41,13 @@
 # "a" is an atomic vector w/ a length of 1:
 > a <- 107
 > length(a)
-
 ## [1] 1
+```
+* The `c()` function is the primary way to combine elements to create an atomic vector
+```
+> ages <- c(47, 28, 77)
+> ages
+```
+
 ```
 
