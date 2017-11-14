@@ -48,6 +48,8 @@
 ```
 > ages <- c(47, 28, 77)
 > ages
+
+## [1] 47 28 77
 ```
 
 **TYPES OF ATOMIC VECTORS:**
