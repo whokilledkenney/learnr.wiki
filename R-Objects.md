@@ -112,4 +112,7 @@ _**Matrices and arrays are special kinds of atomic vectors**_
 > dim(m)
 ```
 
-* `   
+```
+# Find out if the object is a matrix
+> is.matrix(x)
+```   
