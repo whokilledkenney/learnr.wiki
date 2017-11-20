@@ -36,10 +36,8 @@
 **DEAL W/ LEVELS**
 ```
 > levels(x) 
+
 > levels(x) <- value
 ```
 * `x` – an object, for example, a factor
-
-
 * `value` – Default method, `null`, is a character vector. 
-```
