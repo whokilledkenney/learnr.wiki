@@ -17,6 +17,7 @@ Factors are created using a vector.
 > factor.apple <- factor(apple_colors)
 
 # View the new factor.
+
 > print(factor.apple)
 > print(nlevels(factor.apple))
 ```
