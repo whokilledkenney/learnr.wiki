@@ -133,6 +133,6 @@ sequence.vector <- 2:14
 ## Matrices
 * A matrix is a two-dimensional atomic vector, which means it has columns and rows. 
 * Essentially, matrices are atomic vectors with dimensions, `dim()`, added to it.
+* The `dim()` command can only be used with matrices and data frames.
 * Matrices are constructed column-wise. This means that the default of `byrow` is `FALSE`; that is, the matrix is filled by column vectors, and therefore, R reads the matrix by its columns. 
 * COMMAND: `matrix(x, nrow=, ncol=, byrow=TRUE/FALSE)`
-* The `dim()` command can only be used with matrices and data frames.
