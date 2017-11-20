@@ -29,3 +29,6 @@
 > :
 ```
 
+***
+
+## Factor Functions
