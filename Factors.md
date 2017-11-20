@@ -8,6 +8,7 @@
 Factors are created using a vector. 
 ```
 # Create a factor with a vector.
+
 > f <- c("green", "red", "blue")
 > f
 ```
