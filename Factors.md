@@ -9,6 +9,14 @@ Factors are created using a vector.
 ```
 # Create a factor with a vector.
 
-> f <- c("green", "red", "blue")
-> f
+> apple_colors <- c("green", "red", "yellow")
+> apple_colors
+
+# Then, create a factor object.
+
+> factor.apple <- factor(apple_colors)
+
+# View the new factor.
+> print(factor.apple)
+> print(nlevels(factor.apple))
 ```
