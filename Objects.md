@@ -41,7 +41,7 @@
 * [Atomic Vectors](https://github.com/whokilledkenney/learnr/wiki/Objects#atomic-vectors)
 * [Lists](https://github.com/whokilledkenney/learnr/wiki/Objects#lists)
 * [Factors](https://github.com/whokilledkenney/learnr/wiki/Objects#factors)
-* Matrices & Arrays
+* [Matrices & Arrays](https://github.com/whokilledkenney/learnr/wiki/Objects#matrices)
 * Data frames
 
 **_The Two Ways to Define an R Object_: Dimensions & Hetero/Homogeneity**
