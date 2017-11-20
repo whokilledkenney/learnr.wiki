@@ -135,3 +135,4 @@ sequence.vector <- 2:14
 * Essentially, matrices are atomic vectors with dimensions, `dim()`, added to it.
 * Matrices are constructed column-wise. This means that the default of `byrow` is `FALSE`; that is, the matrix is filled by column vectors, and therefore, R reads the matrix by its columns. 
 * COMMAND: `matrix(x, nrow=, ncol=, byrow=TRUE/FALSE)`
+* The `dim()` command can only be used with matrices and data frames.
