@@ -1,6 +1,6 @@
 # Table of Contents
 ### Objects
-* (Data Type)[https://github.com/whokilledkenney/learnr/wiki/Data-Type]
+* [Data Type](https://github.com/whokilledkenney/learnr/wiki/Data-Type)
 
 ***
 # Links
