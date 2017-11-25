@@ -3,6 +3,9 @@
 1. [Introduction]
 2. Vectors
 
+## Commands of This Topic
+
+
 ***
 # 1. Introduction
 
@@ -11,10 +14,10 @@
 * _Scalars_ – A single number.
 
 ```
-# Create a scalar variable, x, w/ the numeric value of five:
-
+# Create a numeric scalar w/ a value of five:
 > x <- 5
+
+# Create a logical scalar
 ```
   
-* Vectors
-* 
+* _Vectors_ – A sequence of numeric values of the same type/class. 
