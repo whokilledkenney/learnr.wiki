@@ -6,8 +6,15 @@
 ***
 # 1. Introduction
 
-### Fundamental Kinds of R Objects/Data Structures:
+### Fundamental Kinds of R Objects/Data Structures/Variables:
 
-* Scalars 
+* _Scalars_ – A single number.
+
+```
+# Create a scalar variable, x, w/ the numeric value of five:
+
+> x <- 5
+```
+  
 * Vectors
 * 
