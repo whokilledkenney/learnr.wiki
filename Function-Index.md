@@ -12,7 +12,7 @@
 * `class(x)` – What kind of object is it? (high-level)
 
 ### Object Summaries
-*`summary(x)` – Descriptive statistics
+* `summary(x)` – Descriptive statistics
     * The output differs depending on the variable (object) type:
     
  
