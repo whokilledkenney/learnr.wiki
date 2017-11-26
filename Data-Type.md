@@ -14,17 +14,17 @@
 
 * **_Classes_** define how objects of a certain **_type_** will look. Classes are attached to an object in the form of an _**attribute**_.
 
-## 1.1. Three Fundamental Kinds of Data Types/Structures/Variables:
+## 1.1. Three Fundamental Kinds of Data Types/Structures/Variables
 
-* _Scalars_ – A single number.
+* _Scalar Variables_ – A single number.
+* _Vector Variables_ – A sequence of numeric values of the same type/class. 
+* _Matrix Variables_ – A two-dimensional tabular (rectangular) display of data with both rows and columns. Like vectors, objects must be of the same type.
 
+#### 1.1.1. RELATED COMMANDS:
 ```
-# Create a numeric scalar w/ a value of five:
-> x <- 5
+> str(x) # Examine the structure of an object.
+> typeof(x) # What is it?
+> class(x) # What is it?
 ```
-* _Vectors_ – A sequence of numeric values of the same type/class. 
-```
-# Create a vector:
-> x <- c(2, 6, 3)
-```
-* _Matrices_ – 
+
+## 1.2. 
