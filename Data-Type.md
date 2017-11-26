@@ -4,7 +4,11 @@
 
    1.1. [Three Fundamental Kinds of Data Types/Structures/Variables](https://github.com/whokilledkenney/learnr/wiki/Data-Type#11-three-fundamental-kinds-of-data-typesstructuresvariables)
    
-   1.2 [Five Basic Object Classes](https://github.com/whokilledkenney/learnr/wiki/Data-Type#12-five-basic-object-classes)
+   1.2. [Five Basic Object Classes](https://github.com/whokilledkenney/learnr/wiki/Data-Type#12-five-basic-object-classes)
+
+   1.3. [Object Attributes](https://github.com/whokilledkenney/learnr/wiki/Data-Type#13-object-attributes)
+
+   1.4. [Overview of Basic Object Types](https://github.com/whokilledkenney/learnr/wiki/Data-Type#14-overview-of-the-basic-data-types)
 
 2. [Vectors](https://github.com/whokilledkenney/learnr/wiki/Data-Type#2-vectors)
    
