@@ -1,6 +1,7 @@
 ## Page Contents
 
-1. [Introduction](https://github.com/whokilledkenney/learnr/wiki/Data-Type#1-introduction)
+1. [Overview](https://github.com/whokilledkenney/learnr/wiki/Data-Type#1-introduction)
+   1.1 [Fundamental Kinds of R Objects/Data Structures]
 
 2. Vectors
 
@@ -8,9 +9,9 @@
 
 
 ***
-# 1. Introduction
+# 1. Overview
 
-### Fundamental Kinds of R Objects/Data Structures/Variables:
+### 1.1 Fundamental Kinds of R Objects/Data Structures/Variables:
 
 * _Scalars_ – A single number.
 
@@ -24,3 +25,5 @@
 > x <- c(2, 6, 3)
 ```
 * _Matrices_ – 
+
+* _Data Frames_ – 
