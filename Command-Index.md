@@ -11,7 +11,9 @@
 ```
 > attributes(obj) # Returns the object's attribute list. 
 ```
-##### Output: Two possible returns from this command – a named list of attributes, or `NULL`.
+##### Output: 
+
+Two possible returns from this command – a named list of attributes, or `NULL`.
 
 
     
