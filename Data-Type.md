@@ -6,7 +6,9 @@
    
    1.2 [Five Basic Object Classes](https://github.com/whokilledkenney/learnr/wiki/Data-Type#12-five-basic-object-classes)
 
-2. Vectors
+2. [Vectors](https://github.com/whokilledkenney/learnr/wiki/Data-Type#2-vectors)
+   
+   2.1. [Atomic Vectors](https://github.com/whokilledkenney/learnr/wiki/Data-Type#21-atomic-vectors)
 
 ## Commands of This Topic:
 
