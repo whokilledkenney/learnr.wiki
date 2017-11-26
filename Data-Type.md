@@ -89,5 +89,9 @@
 * Vectors come in two varieties:
   * **Atomic Vectors** – All elements in the vector are of the same type/class.
       * Matrices and arrays are also homogeneous.
-  * **Lists (Generic Vectors** – Elements in the vector can be of different types/classes).
+  * **Lists (Generic Vectors)** – Elements in the vector can be of different types/classes).
       * Data frames are also heterogeneous.
+
+## 2.1. Atomic Vectors
+
+* Atomic vectors are the most basic object; they are a series of values (either numeric or character) of the same type. 
