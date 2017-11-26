@@ -16,6 +16,7 @@
 
 * **_Classes_** define how objects of a certain **_type_** will look. Classes are attached to an object in the form of an _**attribute**_.
 * Each of the five basic object classes have attributes. Think of attributes as "identifiers" of the classes; that is, names or numbers which identifies the object class.
+* Object attributes should be thought of as a set, not a vector or list. This is because attributes aren't stored internally in R. 
 
 ## 1.1. Three Fundamental Kinds of Data Types/Structures/Variables
 
@@ -54,6 +55,10 @@
 
 #### 1.3.1. RELATED COMMANDS:
 ```
+> attributes(obj) # Returns the object's attribute list
+
+
+```
 > names(x) # Gives names of columns and rows, or the dimensions.
 > dim(x) # Retrieves the dimensions attribute of an object.
 > class(x)
@@ -67,6 +72,8 @@
 * Factors
 * Matrices & Arrays
 * Data Frames
+```
+> is.atomic
 
 # 2. Vectors
 
