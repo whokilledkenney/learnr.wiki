@@ -73,4 +73,6 @@
 * _**Vectors**_ are one-dimensional sequences of values of the same type (character or numeric). 
 * Vectors come in two varieties:
   * **Atomic Vectors** – All elements in the vector are of the same type/class.
+      * Matrices and arrays are also homogeneous.
   * **Lists (Generic Vectors** – Elements in the vector can be of different types/classes).
+      * Data frames are also heterogeneous.
