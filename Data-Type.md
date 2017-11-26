@@ -64,7 +64,6 @@
 > attributes(obj) # Returns the object's attribute list
 
 # ATTRIBUTE COMMANDS:
-> class(x)
 > names(x) # Gives names of columns and rows, or the dimensions.
 > dim(x) # Retrieves the dimensions attribute of an object.
 > class(x)
