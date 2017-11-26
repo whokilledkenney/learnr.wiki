@@ -28,7 +28,7 @@
 
 * _Scalar Variables_ – A single number.
 * _Vector Variables_ – A sequence of numeric values of the same type/class. 
-* _Matrix Variables_ – A two-dimensional tabular (rectangular) display of data with both rows and columns. Like vectors, objects must be of the same type. The columns of a matrix must be of the same length as well.
+* _Matrix Variables_ – A two-dimensional tabular (rectangular) display of data with both rows and columns. Like atomic vectors, objects must be of the same type. The columns of a matrix must be of the same length as well.
 
 #### 1.1.1. RELATED COMMANDS:
 ```
