@@ -3,7 +3,7 @@
 1. [Introduction]
 2. Vectors
 
-## Commands of This Topic
+## Commands of This Topic:
 
 
 ***
@@ -16,8 +16,10 @@
 ```
 # Create a numeric scalar w/ a value of five:
 > x <- 5
-
-# Create a logical scalar
 ```
-  
 * _Vectors_ – A sequence of numeric values of the same type/class. 
+```
+# Create a vector:
+> x <- c(2, 6, 3)
+```
+* _Matrices_ – 
