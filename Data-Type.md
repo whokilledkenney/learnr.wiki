@@ -1,6 +1,6 @@
 ## Page Contents
 
-1. [Overview](https://github.com/whokilledkenney/learnr/wiki/Data-Type#1-introduction)
+1. [Introduction](https://github.com/whokilledkenney/learnr/wiki/Data-Type#1-introduction)
 
    1.1. [Three Fundamental Kinds of Data Types/Structures/Variables](https://github.com/whokilledkenney/learnr/wiki/Data-Type#11-three-fundamental-kinds-of-data-typesstructuresvariables)
    
@@ -12,9 +12,10 @@
 
 
 ***
-# 1. Overview
+# 1. Introduction
 
 * **_Classes_** define how objects of a certain **_type_** will look. Classes are attached to an object in the form of an _**attribute**_.
+* Each of the five basic object classes have attributes. Think of attributes as "identifiers" of the classes; that is, names or numbers which identifies the object class.
 
 ## 1.1. Three Fundamental Kinds of Data Types/Structures/Variables
 
@@ -44,3 +45,32 @@
 > typeof(x)
 > mode(x)
 ```
+## 1.3. Object Attributes
+
+* Names (dimension names)
+* Dimensions (number of rows and columns)
+* Class
+* Length 
+
+#### 1.3.1. RELATED COMMANDS:
+```
+> names(x) # Gives names of columns and rows, or the dimensions.
+> dim(x) # Retrieves the dimensions attribute of an object.
+> class(x)
+> length(x)
+```
+
+## 1.4. Overview of the Basic Data Types
+
+* Vectors
+* Lists
+* Factors
+* Matrices & Arrays
+* Data Frames
+
+# 2. Vectors
+
+* _**Vectors**_ are one-dimensional sequences of values of the same type (character or numeric). 
+* Vectors come in two varieties:
+  * **Atomic Vectors** – All elements in the vector are of the same type/class.
+  * **Lists (Generic Vectors** – Elements in the vector can be of different types/classes).
