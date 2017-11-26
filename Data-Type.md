@@ -18,13 +18,27 @@
 
 * _Scalar Variables_ – A single number.
 * _Vector Variables_ – A sequence of numeric values of the same type/class. 
-* _Matrix Variables_ – A two-dimensional tabular (rectangular) display of data with both rows and columns. Like vectors, objects must be of the same type.
+* _Matrix Variables_ – A two-dimensional tabular (rectangular) display of data with both rows and columns. Like vectors, objects must be of the same type. The columns of a matrix must be of the same length as well.
 
 #### 1.1.1. RELATED COMMANDS:
 ```
 > str(x) # Examine the structure of an object.
 > typeof(x) # What is it?
 > class(x) # What is it?
+> length(x) # How many elements in a matrix-like object?
 ```
 
-## 1.2. 
+## 1.2. Five Basic Object Classes
+
+* _Numeric_ – Numbers, including decimals.
+* _Integer_ – Numbers, but no decimals.
+* _Character_ – Categorical values; words and letters.
+* _Complex_
+* _Logical_ – True or false.
+
+#### 1.2.1. RELATED COMMANDS:
+```
+> class(x)
+> typeof(x)
+> mode(x)
+```
