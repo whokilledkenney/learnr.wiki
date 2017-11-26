@@ -2,7 +2,7 @@
 
 1. [Overview](https://github.com/whokilledkenney/learnr/wiki/Data-Type#1-introduction)
 
-   1.1. [Three Fundamental Kinds of Data Types/Structures/Variables]
+   1.1. [Three Fundamental Kinds of Data Types/Structures/Variables](https://github.com/whokilledkenney/learnr/wiki/Data-Type#11-three-fundamental-kinds-of-data-typesstructuresvariables)
 
 2. Vectors
 
