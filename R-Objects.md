@@ -140,3 +140,7 @@ _**Matrices and arrays are special kinds of atomic vectors**_
 * If `is.matrix` returns `TRUE`, then `x` is a matrix. That means it has a `dim` attribute of `length` and `FALSE` otherwise. 
 * Dimensions turn vectors into matrices
 * **Arrays** are matrices that can have more than two dimensions
+
+```
+>cbind()
+```
